@@ -87,7 +87,6 @@
       "book-095"
     ],
     "article": [
-      "art-045",
       "art-036",
       "art-055",
       "art-051",
@@ -1364,6 +1363,12 @@
       "type": "book",
       "at": "2026-11-29T13:22:59+00:00",
       "url": "https://bsky.app/profile/codersite.bsky.social/post/3n3hcso3qpr2k"
+    },
+    {
+      "id": "art-045",
+      "type": "article",
+      "at": "2026-11-29T17:31:00+00:00",
+      "url": "https://bsky.app/profile/codersite.bsky.social/post/3n3hqo5elue2u"
     }
   ]
 }

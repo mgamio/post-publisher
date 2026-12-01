@@ -103,7 +103,6 @@
       "art-004"
     ],
     "quote": [
-      "quote-056",
       "quote-031",
       "quote-113",
       "quote-003",
@@ -736,6 +735,12 @@
       "type": "medium",
       "at": "2026-12-01T09:01:01+00:00",
       "url": "https://mastodon.social/@codersite_dev/117710236012500419"
+    },
+    {
+      "id": "quote-056",
+      "type": "quote",
+      "at": "2026-12-01T18:01:08+00:00",
+      "url": "https://mastodon.social/@codersite_dev/117712359904681173"
     }
   ]
 }

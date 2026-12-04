@@ -150,7 +150,6 @@
       "quote-028"
     ],
     "medium": [
-      "med-016",
       "med-036",
       "med-025",
       "med-033",
@@ -761,6 +760,12 @@
       "type": "book",
       "at": "2026-12-03T18:00:59+00:00",
       "url": "https://mastodon.social/@codersite_dev/117723683876053385"
+    },
+    {
+      "id": "med-016",
+      "type": "medium",
+      "at": "2026-12-04T09:00:59+00:00",
+      "url": "https://mastodon.social/@codersite_dev/117727222802876964"
     }
   ]
 }

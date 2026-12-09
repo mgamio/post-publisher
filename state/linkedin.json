@@ -1,7 +1,6 @@
 {
   "bags": {
     "article": [
-      "art-010",
       "art-003",
       "art-057",
       "art-002",
@@ -256,6 +255,12 @@
       "type": "article",
       "at": "2026-12-08T16:30:49+00:00",
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7536105019775795200/"
+    },
+    {
+      "id": "art-010",
+      "type": "article",
+      "at": "2026-12-09T16:30:57+00:00",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536467439157592064/"
     }
   ]
 }

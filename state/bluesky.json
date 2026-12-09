@@ -59,9 +59,7 @@
       "book-054",
       "book-095"
     ],
-    "article": [
-      "art-039"
-    ]
+    "article": []
   },
   "announced": [],
   "history": [
@@ -1654,6 +1652,12 @@
       "type": "medium",
       "at": "2026-12-09T05:30:46+00:00",
       "url": "https://bsky.app/profile/codersite.bsky.social/post/3n47n3iff3l2r"
+    },
+    {
+      "id": "art-039",
+      "type": "article",
+      "at": "2026-12-09T09:31:07+00:00",
+      "url": "https://bsky.app/profile/codersite.bsky.social/post/3n4a2jb2ylx2u"
     }
   ]
 }

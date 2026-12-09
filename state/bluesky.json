@@ -1,7 +1,6 @@
 {
   "bags": {
     "medium": [
-      "med-016",
       "med-020",
       "med-018"
     ],
@@ -1649,6 +1648,12 @@
       "type": "article",
       "at": "2026-12-09T01:30:47+00:00",
       "url": "https://bsky.app/profile/codersite.bsky.social/post/3n477oeqore2y"
+    },
+    {
+      "id": "med-016",
+      "type": "medium",
+      "at": "2026-12-09T05:30:46+00:00",
+      "url": "https://bsky.app/profile/codersite.bsky.social/post/3n47n3iff3l2r"
     }
   ]
 }

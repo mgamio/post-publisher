@@ -49,6 +49,12 @@
       "type": "article",
       "at": "2026-12-08T17:31:00+00:00",
       "url": "https://dev.to/moisesgamio/big-o-notation-in-java-time-and-space-complexity-for-coding-interviews-3hl9"
+    },
+    {
+      "id": "optimize-java-app-performance",
+      "type": "article",
+      "at": "2026-12-15T17:30:55+00:00",
+      "url": "https://dev.to/moisesgamio/java-app-slow-under-load-a-step-by-step-performance-playbook-3o6k"
     }
   ]
 }

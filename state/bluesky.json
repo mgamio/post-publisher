@@ -2,7 +2,6 @@
   "bags": {
     "medium": [],
     "quote": [
-      "quote-070",
       "quote-099",
       "quote-045",
       "quote-006",
@@ -1905,6 +1904,12 @@
       "type": "article",
       "at": "2026-12-15T09:30:45+00:00",
       "url": "https://bsky.app/profile/codersite.bsky.social/post/3n4p5c4yi6c2r"
+    },
+    {
+      "id": "quote-070",
+      "type": "quote",
+      "at": "2026-12-15T13:31:00+00:00",
+      "url": "https://bsky.app/profile/codersite.bsky.social/post/3n4pkppy65t2v"
     }
   ]
 }

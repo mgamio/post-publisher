@@ -1,7 +1,6 @@
 {
   "bags": {
     "book": [
-      "book-094",
       "book-045",
       "book-018",
       "book-012",
@@ -871,6 +870,12 @@
       "type": "article",
       "at": "2026-12-14T18:00:57+00:00",
       "url": "https://mastodon.social/@codersite_dev/117785969165350599"
+    },
+    {
+      "id": "book-094",
+      "type": "book",
+      "at": "2026-12-15T09:00:58+00:00",
+      "url": "https://mastodon.social/@codersite_dev/117789508193181963"
     }
   ]
 }

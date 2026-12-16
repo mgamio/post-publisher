@@ -81,7 +81,6 @@
       "art-004"
     ],
     "quote": [
-      "quote-087",
       "quote-075",
       "quote-002",
       "quote-098",
@@ -881,6 +880,12 @@
       "type": "article",
       "at": "2026-12-15T18:00:58+00:00",
       "url": "https://mastodon.social/@codersite_dev/117791631522301943"
+    },
+    {
+      "id": "quote-087",
+      "type": "quote",
+      "at": "2026-12-16T09:00:58+00:00",
+      "url": "https://mastodon.social/@codersite_dev/117795170445008637"
     }
   ]
 }

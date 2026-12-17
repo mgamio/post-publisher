@@ -30,7 +30,6 @@
       "quote-058"
     ],
     "book": [
-      "book-059",
       "book-008",
       "book-096",
       "book-065",
@@ -1984,6 +1983,12 @@
       "type": "book",
       "at": "2026-12-17T05:30:49+00:00",
       "url": "https://bsky.app/profile/codersite.bsky.social/post/3n4tqsxfsyn2t"
+    },
+    {
+      "id": "book-059",
+      "type": "book",
+      "at": "2026-12-17T09:30:50+00:00",
+      "url": "https://bsky.app/profile/codersite.bsky.social/post/3n4u6a5u75i2v"
     }
   ]
 }

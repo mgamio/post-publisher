@@ -72,7 +72,6 @@
       "art-004"
     ],
     "quote": [
-      "quote-098",
       "quote-089",
       "quote-015",
       "quote-020",
@@ -946,6 +945,12 @@
       "type": "book",
       "at": "2026-12-22T09:01:02+00:00",
       "url": "https://mastodon.social/@codersite_dev/117829144768259405"
+    },
+    {
+      "id": "quote-098",
+      "type": "quote",
+      "at": "2026-12-22T18:00:59+00:00",
+      "url": "https://mastodon.social/@codersite_dev/117831267868398331"
     }
   ]
 }

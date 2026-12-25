@@ -65,7 +65,6 @@
       "book-016"
     ],
     "article": [
-      "art-009",
       "art-016",
       "art-004"
     ],
@@ -976,6 +975,12 @@
       "type": "quote",
       "at": "2026-12-25T08:59:33+00:00",
       "url": "https://mastodon.social/@codersite_dev/117846125662401301"
+    },
+    {
+      "id": "art-009",
+      "type": "article",
+      "at": "2026-12-25T18:01:01+00:00",
+      "url": "https://mastodon.social/@codersite_dev/117848254848196808"
     }
   ]
 }

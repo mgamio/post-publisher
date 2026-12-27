@@ -66,7 +66,6 @@
     ],
     "article": [],
     "quote": [
-      "quote-043",
       "quote-090",
       "quote-092",
       "quote-066",
@@ -990,6 +989,12 @@
       "type": "article",
       "at": "2026-12-26T18:00:59+00:00",
       "url": "https://mastodon.social/@codersite_dev/117853917004748996"
+    },
+    {
+      "id": "quote-043",
+      "type": "quote",
+      "at": "2026-12-27T09:01:16+00:00",
+      "url": "https://mastodon.social/@codersite_dev/117857457079796382"
     }
   ]
 }

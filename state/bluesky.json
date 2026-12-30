@@ -17,7 +17,6 @@
       "med-020"
     ],
     "quote": [
-      "quote-112",
       "quote-032",
       "quote-113",
       "quote-084",
@@ -2441,6 +2440,12 @@
       "type": "article",
       "at": "2026-12-30T01:31:11+00:00",
       "url": "https://bsky.app/profile/codersite.bsky.social/post/3n5tzifnvxf23"
+    },
+    {
+      "id": "quote-112",
+      "type": "quote",
+      "at": "2026-12-30T05:30:52+00:00",
+      "url": "https://bsky.app/profile/codersite.bsky.social/post/3n5uguymdor2r"
     }
   ]
 }

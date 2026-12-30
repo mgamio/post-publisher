@@ -1,7 +1,6 @@
 {
   "bags": {
     "quote": [
-      "quote-143",
       "quote-042",
       "quote-114",
       "quote-115",
@@ -590,6 +589,12 @@
       "type": "quote",
       "at": "2026-12-29T23:31:01+00:00",
       "url": "https://x.com/i/web/status/2138055218441134142"
+    },
+    {
+      "id": "quote-143",
+      "type": "quote",
+      "at": "2026-12-30T17:30:57+00:00",
+      "url": "https://x.com/i/web/status/2138327001257914401"
     }
   ]
 }

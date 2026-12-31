@@ -165,7 +165,6 @@
       "quote-028"
     ],
     "medium": [
-      "med-025",
       "med-033",
       "med-003",
       "med-029",
@@ -1098,6 +1097,12 @@
       "type": "article",
       "at": "2026-12-30T18:01:01+00:00",
       "url": "https://mastodon.social/@codersite_dev/117876566570730781"
+    },
+    {
+      "id": "med-025",
+      "type": "medium",
+      "at": "2026-12-31T09:00:59+00:00",
+      "url": "https://mastodon.social/@codersite_dev/117880105199887453"
     }
   ]
 }

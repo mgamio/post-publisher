@@ -109,9 +109,7 @@
       "book-020",
       "book-043"
     ],
-    "medium": [
-      "med-002"
-    ]
+    "medium": []
   },
   "announced": [],
   "history": [
@@ -2412,6 +2410,12 @@
       "type": "medium",
       "at": "2027-01-02T00:30:46+00:00",
       "url": "https://www.facebook.com/340966766397769_1667303035201582"
+    },
+    {
+      "id": "med-002",
+      "type": "medium",
+      "at": "2027-01-02T04:31:09+00:00",
+      "url": "https://www.facebook.com/340966766397769_1667464701852082"
     }
   ]
 }

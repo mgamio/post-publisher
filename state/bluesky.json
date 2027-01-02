@@ -173,9 +173,7 @@
       "book-045",
       "book-014"
     ],
-    "article": [
-      "art-008"
-    ]
+    "article": []
   },
   "announced": [],
   "history": [
@@ -2638,6 +2636,12 @@
       "type": "article",
       "at": "2027-01-02T09:30:44+00:00",
       "url": "https://bsky.app/profile/codersite.bsky.social/post/3n64fooo2m32i"
+    },
+    {
+      "id": "art-008",
+      "type": "article",
+      "at": "2027-01-02T13:30:48+00:00",
+      "url": "https://bsky.app/profile/codersite.bsky.social/post/3n64t3yacok2y"
     }
   ]
 }
